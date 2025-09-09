@@ -34,11 +34,11 @@
 
 *Screenshot of AMPPS running http://localhost*:
 
-![AMPPS Installation Screenshot](lis4381/a1/ampps.png)
+![AMPPS Installation Screenshot](/a1/ampps.png)
 
 *Screenshot of running java Hello*:
 
-![JDK Installation Screenshot](a1/jdk_install.png)
+![JDK Installation Screenshot](/a1/jdk_install.png)
 
 *Screenshot of Android Studio - My First App*:
 
