@@ -1,17 +1,11 @@
-> **NOTE:** This README.md file should be placed at the **root of your main directory.**
+# LIS4381 Mobile Web Application Development
 
-# Class number and name
-
-## Your name
-
-### Class Number Requirements:
+## Jancarlo Rojas
 
 *Course Work Links:*
 
 1. [A1 README.md](a1/README.md "My A1 README.md file")
-    - Install something
-    - Assignment requirement
-    - Assignment requirement
-
 2. [A2 README.md](a2/README.md "My A2 README.md file")
-
+2. [A3 README.md](a3/README.md "My A3 README.md file")
+2. [A4 README.md](a4/README.md "My A4 README.md file")
+2. [A5 README.md](a5/README.md "My A5 README.md file")
