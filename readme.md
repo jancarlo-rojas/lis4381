@@ -1,20 +1,17 @@
-1.Ssh-keygen produces 3 files, a public key a private key and a known host file
+> **NOTE:** This README.md file should be placed at the **root of your main directory.**
 
-2.It stores the file holding everything in my specific user I created the key under
+# Class number and name
 
+## Your name
 
+### Class Number Requirements:
 
-Git init, Create an empty Git repository or reinitialize an existing one
+*Course Work Links:*
 
-Git status gives you ownership details it said It detected dubious ownership
+1. [A1 README.md](a1/README.md "My A1 README.md file")
+    - Install something
+    - Assignment requirement
+    - Assignment requirement
 
-Git add – adds existing files to the index
-
-Git commit – record the pristine state as the first commit in the history
-
-Git push – make changes from local files
-
-Git pull- receive your files
-
-git rm -r (filename)- remove filess
+2. [A2 README.md](a2/README.md "My A2 README.md file")
 
