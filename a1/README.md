@@ -9,17 +9,6 @@
 1. Produces a private key and a public key
 2. These files got stored in my user folder inside another folder named .ssh
 
-#### README.md file should include the following items:
-
-* Bullet-list items
-* 
-* 
-* 
-
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
 > #### Git commands w/short descriptions:
 
 1. git init - create an empty git repo or reinit an existing one
