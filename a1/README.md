@@ -34,7 +34,7 @@
 
 *Screenshot of AMPPS running http://localhost*:
 
-![AMPPS Installation Screenshot](/a1/ampps.png)
+![AMPPS Installation Screenshot](/a1/aamps.png)
 
 *Screenshot of running java Hello*:
 
