@@ -5,13 +5,13 @@
 *Course Work Links:*
 
 1. [A1 README.md](a1/README.md "My A1 README.md file")
-	-Install AAMPS
-	-Install JDK
-	-Install Android Studio and create My First App
-	-Provide screenshots of installations
-	-Create Bitbucket repo
-	-Complete Bitbucket tutorials
-	-Provide git command descriptions
+	- Install AAMPS
+	- Install JDK
+	- Install Android Studio and create My First App
+	- Provide screenshots of installations
+	- Create Bitbucket repo
+	- Complete Bitbucket tutorials
+	- Provide git command descriptions
 2. [A2 README.md](a2/README.md "My A2 README.md file")
 2. [A3 README.md](a3/README.md "My A3 README.md file")
 2. [A4 README.md](a4/README.md "My A4 README.md file")
