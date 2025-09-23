@@ -18,6 +18,6 @@
 
 *Screenshot of second screen*:
 
-![Second Screenshot](lis4381\a2\a2pbj2.png)
+![Second Screenshot](\a2\a2pbj2.png)
 
 
