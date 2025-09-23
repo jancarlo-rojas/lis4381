@@ -31,4 +31,4 @@
 
 *Screenshot of Android Studio - My First App*:
 
-![Android Studio Installation Screenshot](/a1/android.png)
+![Android Studio Installation Screenshot](android.png)
