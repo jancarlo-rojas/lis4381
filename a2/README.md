@@ -7,6 +7,7 @@
 - Button which changes screen
 - Change Background Color
 - Change Text Color
+- Skillsets 1-3
 
 
 
@@ -20,4 +21,14 @@
 
 ![Second Screenshot](/a2/a2pbj2.png)
 
+#### Skillsets 1-3
+
+*SS1
+![First SS](img/skillset1.png)
+
+*SS2
+![Second SS](img/skillset2.png)
+
+*SS3
+![Third SS](img/skillset3.png)
 
