@@ -23,12 +23,15 @@
 
 #### Skillsets 1-3
 
-*SS1
+*SS1:
+
 ![First SS](img/skillset1.png)
 
-*SS2
+*SS2:
+
 ![Second SS](img/skillset2.png)
 
-*SS3
+*SS3:
+
 ![Third SS](img/skillset3.png)
 
