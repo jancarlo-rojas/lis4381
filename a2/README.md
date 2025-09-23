@@ -25,13 +25,13 @@
 
 *SS1:
 
-![First SS](img/skillset1.png)
+![First SS](/img/skillset1.png)
 
 *SS2:
 
-![Second SS](img/skillset2.png)
+![Second SS](/img/skillset2.png)
 
 *SS3:
 
-![Third SS](img/skillset3.png)
+![Third SS](/img/skillset3.png)
 
