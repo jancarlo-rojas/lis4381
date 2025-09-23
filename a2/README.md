@@ -1,51 +1,23 @@
-> **NOTE:** This README.md file should be placed at the **root of each subdirectory--e.g., a1, a2, etc.**
->
->Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
->
+# LIS4381
 
-# Course Title
+## Jancarlo Rojas
 
-## Your Name
+### Assignment 2 Requirements:
+- Create a Recipe in Android Studio
+- Button which changes screen
+- Change Background Color
+- Change Text Color
 
-### Assignment # Requirements:
 
-*Sub-Heading:*
-
-1. Ordered-list items
-2. 
-3. 
-
-#### README.md file should include the following items:
-
-* Bullet-list items
-* 
-* 
-* 
-
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
-> #### Git commands w/short descriptions:
-
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
 
 #### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
 
-*Screenshot of AMPPS running http://localhost*:
+*Screenshot of First Screen:
 
-![AMPPS Installation Screenshot](img/ampps.png)
+![First Screenshot](/a2/a2pbj.png)
 
-*Screenshot of running java Hello*:
+*Screenshot of second screen*:
 
-![JDK Installation Screenshot](img/jdk_install.png)
+![Second Screenshot](/a2/a2pbj2.png)
 
-*Screenshot of Android Studio - My First App*:
 
-![Android Studio Installation Screenshot](img/android.png)
