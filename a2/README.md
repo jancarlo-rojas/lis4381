@@ -13,7 +13,7 @@
 
 #### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
 
-*Screenshot of First Screen:
+*Screenshot of First Screen*:
 
 ![First Screenshot](/a2/a2pbj.png)
 
@@ -25,15 +25,15 @@
 
 #### Skillsets 1-3
 
-*SS1:
+*SS1*:
 
 ![First SS](/a2/skillset1.png)
 
-*SS2:
+*SS2*:
 
 ![Second SS](/a2/skillset2.png)
 
-*SS3:
+*SS3*:
 
 ![Third SS](/a2/skillset3.png)
 
