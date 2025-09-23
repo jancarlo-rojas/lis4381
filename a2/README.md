@@ -27,7 +27,7 @@
 
 *SS1:
 
-![First SS](../img/skillset1.png)
+![First SS](/a2/skillset1.png)
 
 *SS2:
 
