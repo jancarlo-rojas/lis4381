@@ -25,15 +25,15 @@
 
 #### Skillsets 1-3
 
-*SS1:
+*SS1_Even_Or_Odd:
 
 ![First SS](/a2/skillset1.png)
 
-*SS2:
+*SS2_Largest_Number:
 
 ![Second SS](/a2/skillset2.png)
 
-*SS3:
+*SS3_Arrays_And_Loops:
 
 ![Third SS](/a2/skillset3.png)
 
