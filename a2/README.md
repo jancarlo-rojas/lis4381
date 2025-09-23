@@ -14,10 +14,10 @@
 
 *Screenshot of First Screen:
 
-![First Screenshot](/a2/a2pbj.png)
+![First Screenshot](a2/a2pbj.png)
 
 *Screenshot of second screen*:
 
-![Second Screenshot](\a2\a2pbj2.png)
+![Second Screenshot](/a2/a2pbj2.png)
 
 
