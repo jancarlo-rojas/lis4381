@@ -13,6 +13,10 @@
 	- Complete Bitbucket tutorials
 	- Provide git command descriptions
 2. [A2 README.md](a2/README.md "My A2 README.md file")
+	- Create a Recipe in Android Studio
+	- Implement a Button which changes screen
+	- Change BG color
+	- Change text color
 2. [A3 README.md](a3/README.md "My A3 README.md file")
 2. [A4 README.md](a4/README.md "My A4 README.md file")
 2. [A5 README.md](a5/README.md "My A5 README.md file")
