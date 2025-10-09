@@ -1,8 +1,3 @@
-> **NOTE:** This README.md file should be placed at the **root of each subdirectory--e.g., a1, a2, etc.**
->
->Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
->
-
 # LIS4381
 
 ## Jancarlo Rojas
@@ -17,7 +12,7 @@
 
 
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+#### Assignment Screenshots:
 
 *Android Studio App*:
 
@@ -52,3 +47,5 @@
 
 | ![Skillset 4](/img/skillset4.png) | ![Skillset 5](/img/skillset5.png) | ![Skillset 6](/img/skillset6.png) |
 |-------------------------|-------------------------|-------------------------|
+
+---

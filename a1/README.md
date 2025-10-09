@@ -9,6 +9,8 @@
 1. Produces a private key and a public key
 2. These files got stored in my user folder inside another folder named .ssh
 
+---
+
 > #### Git commands w/short descriptions:
 
 1. git init - create an empty git repo or reinit an existing one
@@ -19,7 +21,9 @@
 6. git pull - receives your files from online repo
 7. git rm -r (filename) - removes selected file
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+---
+
+#### Assignment Screenshots:
 
 *Screenshot of AMPPS running http://localhost*:
 
@@ -32,3 +36,5 @@
 *Screenshot of Android Studio - My First App*:
 
 ![Android Studio Installation Screenshot](/img/android.png)
+
+---

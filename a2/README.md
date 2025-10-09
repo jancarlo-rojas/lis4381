@@ -11,7 +11,7 @@
 
 ---
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+#### Assignment Screenshots:
 
 *Screenshot of First Screen*:
 
@@ -36,4 +36,6 @@
 *SS3*:
 
 ![Third SS](/img/skillset3.png)
+
+---
 
