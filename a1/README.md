@@ -27,8 +27,8 @@
 
 *Screenshot of running java Hello*:
 
-![JDK Installation Screenshot](img/jdk_install.png)
+![JDK Installation Screenshot](/img/jdk_install.png)
 
 *Screenshot of Android Studio - My First App*:
 
-![Android Studio Installation Screenshot](../img/android.png)
+![Android Studio Installation Screenshot](/img/android.png)
