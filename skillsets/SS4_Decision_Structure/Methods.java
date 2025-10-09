@@ -1,3 +1,5 @@
+package skillsets.SS4_Decision_Structure;
+
 
 import java.util.Scanner;
 
