@@ -18,5 +18,10 @@
 	- Change BG color
 	- Change text color
 2. [A3 README.md](a3/README.md "My A3 README.md file")
+	- Develop a app in Android Studio
+	- Develop 3 Skillsets
+	- Create a database for app
+	- Make app scrollable
+	- Insert data in ERD
 2. [A4 README.md](a4/README.md "My A4 README.md file")
 2. [A5 README.md](a5/README.md "My A5 README.md file")
