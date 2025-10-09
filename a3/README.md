@@ -21,10 +21,10 @@
 
 *Android Studio App*:
 
-| ![Vertical SS](/img/a3app1.png) | ![Vertical SS](/img/a3app2.png) | 
+ ![Vertical SS](/img/a3app1.png)  ![Vertical SS](/img/a3app2.png) 
 
 
-| ![Horizontal SS](/img/a3app3.png) | ![Horizontal SS](/img/a3app4.png) | 
+ ![Horizontal SS](/img/a3app3.png)  ![Horizontal SS](/img/a3app4.png) 
 
 
 
