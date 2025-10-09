@@ -26,22 +26,27 @@
 
  ![Horizontal SS](/img/a3app3.png)  ![Horizontal SS](/img/a3app4.png) 
 
-
-
+---
 
 *ERD*:
 
 ![ERD](/img/ERDa3.png)
+
+---
 
 *Inserts*:
 
 | ![Petstore Inserts](/img/a3erd1.png) | ![Pet Inserts](/img/a3erd2.png) | ![Customer Inserts](/img/a3erd3.png) |
 |-------------------------|-------------------------|-------------------------|
 
+---
+
 *mwb & sql*:
 
 * [a3.mwb](/img/a3.mwb)
 * [a3.sql](/img/a3.sql)
+
+---
 
 *Skillsets 4-6*:
 

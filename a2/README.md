@@ -9,31 +9,31 @@
 - Change Text Color
 - Skillsets 1-3
 
-
+---
 
 #### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
 
 *Screenshot of First Screen*:
 
-![First Screenshot](/a2/a2pbj.png)
+![First Screenshot](/img/a2pbj.png)
 
 *Screenshot of second screen*:
 
-![Second Screenshot](/a2/a2pbj2.png)
+![Second Screenshot](/img/a2pbj2.png)
 
-
+---
 
 #### Skillsets 1-3
 
 *SS1*:
 
-![First SS](/a2/skillset1.png)
+![First SS](/img/skillset1.png)
 
 *SS2*:
 
-![Second SS](/a2/skillset2.png)
+![Second SS](/img/skillset2.png)
 
 *SS3*:
 
-![Third SS](/a2/skillset3.png)
+![Third SS](/img/skillset3.png)
 
