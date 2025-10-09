@@ -3,49 +3,34 @@
 >Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
 >
 
-# Course Title
+# LIS4381
 
-## Your Name
+## Jancarlo Rojas
 
-### Assignment # Requirements:
+### Assignment 4 Requirements:
 
-*Sub-Heading:*
+1. Develop a app in Android Studio
+2. Develop 3 Skillsets
+3. Create a database for app
+4. Make app scrollable
+5. Insert data in ERD
 
-1. Ordered-list items
-2. 
-3. 
 
-#### README.md file should include the following items:
-
-* Bullet-list items
-* 
-* 
-* 
-
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
-> #### Git commands w/short descriptions:
-
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
 
 #### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
 
-*Screenshot of AMPPS running http://localhost*:
+*ERD*:
 
-![AMPPS Installation Screenshot](img/ampps.png)
+![ERD](/a3/ERDa3.png)
 
-*Screenshot of running java Hello*:
+*Skillset 4*:
 
-![JDK Installation Screenshot](img/jdk_install.png)
+![Skillset 4](/a3/skillset4.png)
 
-*Screenshot of Android Studio - My First App*:
+*Skillset 5*:
 
-![Android Studio Installation Screenshot](img/android.png)
+![Skillset 5](/a3/skillset5.png)
+
+*Skillset 6*:
+
+![Skillset 6](/a3/skillset6.png)
