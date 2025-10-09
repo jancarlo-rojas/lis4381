@@ -23,14 +23,7 @@
 
 ![ERD](/a3/ERDa3.png)
 
-*Skillset 4*:
+*Skillsets 4-6*:
 
-![Skillset 4](/a3/skillset4.png)
-
-*Skillset 5*:
-
-![Skillset 5](/a3/skillset5.png)
-
-*Skillset 6*:
-
-![Skillset 6](/a3/skillset6.png)
+| ![Skillset 4](/a3/skillset4.png) | ![Skillset 5](/a3/skillset5.png) | ![Skillset 6](/a3/skillset6.png) |
+|-------------------------|-------------------------|-------------------------|
