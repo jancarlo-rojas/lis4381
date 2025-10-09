@@ -30,8 +30,8 @@
 
 *mwb & sql*:
 
-[mwb](/a3/a3.mwb)
-[sql](/a3/a3.sql)
+* [a3.mwb](/a3/a3.mwb)
+* [a3.sql](/a3/a3.sql)
 
 *Skillsets 4-6*:
 
