@@ -23,6 +23,16 @@
 
 ![ERD](/a3/ERDa3.png)
 
+*Inserts*:
+
+| ![Petstore Inserts](/a3/a3erd1.png) | ![Pet Inserts](/a3/a3erd2.png) | ![Customer Inserts](/a3/a3erd3.png) |
+|-------------------------|-------------------------|-------------------------|
+
+*mwb & sql*:
+
+[mwb](/a3/a3.mwb)
+[sql](/a3/a3.sql)
+
 *Skillsets 4-6*:
 
 | ![Skillset 4](/a3/skillset4.png) | ![Skillset 5](/a3/skillset5.png) | ![Skillset 6](/a3/skillset6.png) |
