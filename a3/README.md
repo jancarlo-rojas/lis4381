@@ -19,6 +19,16 @@
 
 #### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
 
+*Android Studio App*:
+
+| ![Vertical SS](/a3/a3app1.png) | ![Vertical SS](/a3/a3app2.png) | 
+|-------------------------|-------------------------|-------------------------|
+
+| ![Horizontal SS](/a3/a3app3.png) | ![Horizontal SS](/a3/a3app4.png) | 
+|-------------------------|-------------------------|-------------------------|
+
+
+
 *ERD*:
 
 ![ERD](/a3/ERDa3.png)
