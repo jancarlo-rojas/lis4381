@@ -2,7 +2,7 @@
 
 ## Jancarlo Rojas
 
-### Assignment 4 Requirements:
+### Assignment 3 Requirements:
 
 1. Develop a app in Android Studio
 2. Develop 3 Skillsets
@@ -36,10 +36,10 @@
 
 ---
 
-*mwb & sql*:
+*mwb & sql downloads*:
 
-* [a3.mwb](/img/a3.mwb)
-* [a3.sql](/img/a3.sql)
+* [a3.mwb](./a3.mwb)
+* [a3.sql](./a3.sql)
 
 ---
 
