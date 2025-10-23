@@ -62,5 +62,15 @@ public class Methods
         return first + " is " + age;
      }
 
+    public static void generatePseudoRandomNumbers(int[] userArray) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'generatePseudoRandomNumbers'");
+    }
+
+    public static int[] createArray() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'createArray'");
+    }
+
     
 }

@@ -1,4 +1,4 @@
-package skillsets.SS1_Even_Or_Odd;
+
 import java.util.Scanner;
 
 public class Methods

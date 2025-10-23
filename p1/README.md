@@ -1,51 +1,37 @@
-> **NOTE:** This README.md file should be placed at the **root of each subdirectory--e.g., a1, a2, etc.**
->
->Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
->
+# LIS4381
 
-# Course Title
+## Jancarlo Rojas
 
-## Your Name
+### Project 1 Requirements:
 
-### Assignment # Requirements:
 
-*Sub-Heading:*
 
-1. Ordered-list items
-2. 
-3. 
+1. Develop an App in Android Studio
+2. Create a shadow for button
+3. Make app responsive
+4. Create Skillsets
 
-#### README.md file should include the following items:
 
-* Bullet-list items
-* 
-* 
-* 
+---
 
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
-> #### Git commands w/short descriptions:
+---
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
+#### Assignment Screenshots:
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+*Screenshot of Android Studio App*:
 
-*Screenshot of AMPPS running http://localhost*:
+![AMPPS Installation Screenshot](/img/p1and.png)
 
-![AMPPS Installation Screenshot](img/ampps.png)
+*Screenshot of second screen*:
 
-*Screenshot of running java Hello*:
+![JDK Installation Screenshot](/img/p1and2.png)
 
-![JDK Installation Screenshot](img/jdk_install.png)
 
-*Screenshot of Android Studio - My First App*:
+---
 
-![Android Studio Installation Screenshot](img/android.png)
+*Skillsets 7-9*:
+
+| ![Skillset 7](/img/skillset7.png) | ![Skillset 8](/img/skillset8.png) | ![Skillset 9](/img/skillset9.png) |
+|-------------------------|-------------------------|-------------------------|
+
+---
