@@ -17,11 +17,18 @@
 	- Implement a Button which changes screen
 	- Change BG color
 	- Change text color
-2. [A3 README.md](a3/README.md "My A3 README.md file")
+3. [A3 README.md](a3/README.md "My A3 README.md file")
 	- Develop a app in Android Studio
 	- Develop 3 Skillsets
 	- Create a database for app
 	- Make app scrollable
 	- Insert data in ERD
-2. [A4 README.md](a4/README.md "My A4 README.md file")
-2. [A5 README.md](a5/README.md "My A5 README.md file")
+4. [A4 README.md](a4/README.md "My A4 README.md file")
+5. [A5 README.md](a5/README.md "My A5 README.md file")
+
+6. [P1 README.md](p1/README.md "My p1 README.md file")
+	- Develop an App in Android Studio
+	- Create a Shadow for button
+	- Make app responsive
+	- Create Skillsets
+
