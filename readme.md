@@ -24,6 +24,10 @@
 	- Make app scrollable
 	- Insert data in ERD
 4. [A4 README.md](a4/README.md "My A4 README.md file")
+	- Create a online portfolio showing my work done in LIS4381
+	- Bootstrap client-side verification
+	- Develop 3 Skillsets
+	- Add a favicon to each page
 5. [A5 README.md](a5/README.md "My A5 README.md file")
 
 6. [P1 README.md](p1/README.md "My p1 README.md file")

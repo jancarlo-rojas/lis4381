@@ -1,0 +1,76 @@
+/* Theme: Cool Blues / Teal accents */
+:root{
+  --bg-start: #f5fbff;
+  --bg-end: #f0f7fb;
+  --accent: #2b7be3; /* strong blue */
+  --muted: #5b6b7a;
+  --card-bg: #ffffff;
+  --card-border: rgba(43,123,227,0.08);
+  --btn-start: #2b7be3;
+  --btn-end: #1e6ac8;
+}
+
+html,body{
+  height:100%;
+}
+body{
+  background: linear-gradient(180deg,var(--bg-start),var(--bg-end));
+  color:var(--muted);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Page headings */
+h1,h2,h3,h4{
+  color: #173a5e;
+  /* subtle drop shadow to lift headings off the page */
+  text-shadow: 0 2px 6px rgba(23,58,94,0.12);
+}
+
+/* Navbar tweaks (if Bootstrap navbar is used) */
+.navbar-default{ background: transparent; border-color: transparent; }
+.navbar-default .navbar-nav>li>a{ color:var(--accent); font-weight:600; }
+
+/* Ensure the brand text and small logo sit inline and centered with the toolbar */
+.navbar-brand{ display:flex; align-items:center; gap:6px; }
+.navbar-brand .top-favicon{ margin-left:0; height:30px; width:auto; display:inline-block; }
+
+/* Cards and panels */
+.form-card{ background:var(--card-bg); border:1px solid var(--card-border); }
+.panel, .well{ background: linear-gradient(#fff,#fbfdff); border:1px solid rgba(16,24,40,0.04); }
+
+/* Buttons */
+.btn-primary{
+  background: linear-gradient(180deg,var(--btn-start),var(--btn-end));
+  border-color: rgba(16,24,40,0.08);
+  box-shadow: 0 6px 18px rgba(43,123,227,0.12);
+}
+.btn-primary:hover{ background: linear-gradient(180deg,#256fd6,#145fae); }
+
+/* Links */
+a{ color:var(--accent); }
+a:hover{ color:#184f9b; text-decoration:underline; }
+
+/* Footer */
+footer, .footer{ color:#6b7a8a; }
+
+/* Small helpers */
+.small.text-muted{ color:#7a8696; }
+
+/* Make images slightly rounded to match style */
+img{ border-radius:6px; }
+
+/* Small logo/favicon used in the top nav next to Home */
+.top-favicon{
+  height:12px;          /* slightly larger but still small */
+  width:auto;
+  margin-left:4px;      /* slight gap from text */
+  vertical-align:middle;
+  border-radius:3px;    /* subtle rounding to match site images */
+}
+
+@media (max-width:480px){
+  .navbar-brand .top-favicon, .top-favicon{ height:10px; }
+}
+
+/* Responsive tweak: reduce card padding on small screens */
+@media (max-width:480px){ .form-card{ padding:14px; margin:12px; } }

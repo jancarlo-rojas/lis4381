@@ -16,22 +16,22 @@
 
 *Android Studio App*:
 
- ![Vertical SS](/img/a3app1.png)  ![Vertical SS](/img/a3app2.png) 
+ ![Vertical SS](img/a3app1.png)  ![Vertical SS](img/a3app2.png) 
 
 
- ![Horizontal SS](/img/a3app3.png)  ![Horizontal SS](/img/a3app4.png) 
+ ![Horizontal SS](img/a3app3.png)  ![Horizontal SS](img/a3app4.png) 
 
 ---
 
 *ERD*:
 
-![ERD](/img/ERDa3.png)
+![ERD](img/ERDa3.png)
 
 ---
 
 *Inserts*:
 
-| ![Petstore Inserts](/img/a3erd1.png) | ![Pet Inserts](/img/a3erd2.png) | ![Customer Inserts](/img/a3erd3.png) |
+| ![Petstore Inserts](img/a3erd1.png) | ![Pet Inserts](img/a3erd2.png) | ![Customer Inserts](img/a3erd3.png) |
 |-------------------------|-------------------------|-------------------------|
 
 ---
@@ -45,7 +45,7 @@
 
 *Skillsets 4-6*:
 
-| ![Skillset 4](/img/skillset4.png) | ![Skillset 5](/img/skillset5.png) | ![Skillset 6](/img/skillset6.png) |
+| ![Skillset 4](img/skillset4.png) | ![Skillset 5](img/skillset5.png) | ![Skillset 6](img/skillset6.png) |
 |-------------------------|-------------------------|-------------------------|
 
 ---

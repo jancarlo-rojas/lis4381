@@ -1,51 +1,38 @@
-> **NOTE:** This README.md file should be placed at the **root of each subdirectory--e.g., a1, a2, etc.**
->
->Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
->
+# LIS4381
 
-# Course Title
+## Jancarlo Rojas
 
-## Your Name
+### Assignment 4 Requirements:
 
-### Assignment # Requirements:
-
-*Sub-Heading:*
-
-1. Ordered-list items
-2. 
-3. 
+1. Create a online portfolio showing my work done in LIS4381
+2. Bootstrap client-side verification
+3. Develop 3 Skillsets
+4. Add a favicon to each page
 
 #### README.md file should include the following items:
 
-* Bullet-list items
-* 
-* 
-* 
+* Link to portfolio
+* Screenshots of carousel
+* Screenshots of client-side verification
+* Skillset screenshots
 
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
-> #### Git commands w/short descriptions:
+#### Assignment Screenshots:
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
+*Screenshot of Carousel*:
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+![Carousel](img/bitcarousel.png)
 
-*Screenshot of AMPPS running http://localhost*:
+*Screenshot of failed client-side verification*:
 
-![AMPPS Installation Screenshot](img/ampps.png)
+![Successful Client-side verification](img/failedclient.png)
 
-*Screenshot of running java Hello*:
+*Screenshot of succesfull client-side verification*:
 
-![JDK Installation Screenshot](img/jdk_install.png)
+![Failed client-side verification](img/successclient.png)
 
-*Screenshot of Android Studio - My First App*:
+Link to portfolio: [Open portfolio](http://localhost/lis4381/)
 
-![Android Studio Installation Screenshot](img/android.png)
+*Skillsets 10-12*:
+
+| ![Skillset 4](img/skillset10.png) | ![Skillset 5](img/skillset11.png) | ![Skillset 6](img/skillset12.png) |
+|-------------------------|-------------------------|-------------------------|

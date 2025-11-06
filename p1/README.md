@@ -20,18 +20,18 @@
 
 *Screenshot of Android Studio App*:
 
-![AMPPS Installation Screenshot](/img/p1and.png)
+![AMPPS Installation Screenshot](img/p1and.png)
 
 *Screenshot of second screen*:
 
-![JDK Installation Screenshot](/img/p1and2.png)
+![JDK Installation Screenshot](img/p1and2.png)
 
 
 ---
 
 *Skillsets 7-9*:
 
-| ![Skillset 7](/img/skillset7.png) | ![Skillset 8](/img/skillset8.png) | ![Skillset 9](/img/skillset9.png) |
+| ![Skillset 7](img/skillset7.png) | ![Skillset 8](img/skillset8.png) | ![Skillset 9](img/skillset9.png) |
 |-------------------------|-------------------------|-------------------------|
 
 ---
