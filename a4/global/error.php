@@ -37,9 +37,7 @@ require_once "global/footer.php";
 			</div><!-- end starter-template -->        
 	</div><!-- end container -->
 
-	<!-- Bootstrap JavaScript
-	================================================== -->
-	<!-- Placed at end of document so pages load faster -->
+	
 	<?php include_once("../js/include_js.php"); ?>
 
 </body>

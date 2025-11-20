@@ -11,9 +11,9 @@
     <title>LIS4381 - Assignment4</title>
     <?php include_once("../css/include_css.php"); ?>
         <style>
-            /* Bubble-style inputs */
+           
             .form-vertical .form-group label { display:block; margin-bottom:6px; font-weight:600; color:#333; text-align:center; }
-            /* center the bubble inputs under their labels */
+           
             .bubble-row { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; align-items:center; width:100%; margin-top:6px; }
             .bubble-input {
                 display:inline-block;
@@ -38,12 +38,12 @@
                 border:1px solid #d0d7de;
                 background:#fff;
             }
-            /* center the button */
+            
             .form-vertical .form-group.text-center { margin-top:14px; }
 
-            /* Card container to match screenshot-like layout */
+           
             .form-card { max-width:760px; margin:18px auto; padding:22px; background: linear-gradient(#ffffff,#fbfdff); border-radius:12px; box-shadow:0 6px 20px rgba(16,24,40,0.08); border:1px solid rgba(16,24,40,0.04); }
-            /* ensure form content is centered at top */
+           
             .form-card .form-vertical { display:block; }
             .form-card h2 { margin-top:0; }
         </style>
@@ -128,7 +128,7 @@
                     <div id="ytd-feedback" class="help-block text-danger" style="display:none; text-align:center; margin-top:6px;"></div>
                 </div>
 
-                <!-- Comments/Notes removed per request -->
+             
 
                 <div class="form-group text-center">
                     <button type="submit" class="btn btn-primary" name="add" value="Add">Add</button>
@@ -138,16 +138,14 @@
 
             <?php include_once "global/footer.php"; ?>
         
-        </div> <!-- end starter-template -->
-    </div> <!-- end container -->
+        </div> 
+    </div> 
 
-    <!-- Bootstrap JavaScript
-    ================================================== -->
-    <!-- Placed at end of document so pages load faster -->
+  
     <?php include_once("../js/include_js.php"); ?>
 
 <script type="text/javascript">
-//See Regular Expressions: http://www.qcitr.com/usefullinks.htm#lesson7
+
 $(document).ready(function() {
 
     $('#defaultForm').formValidation({
@@ -218,11 +216,11 @@ $(document).ready(function() {
                     	regexp: { regexp: /^\d+(?:\.\d+)?$/, message: 'YTD Sales must contain only numbers and an optional decimal point' }
                 	}
             	},
-            		// comments field removed
+            		
         }
     });
     
-    // Real-time feedback handlers that allow typing but show messages
+    
     var phoneField = $('#phone');
     var phoneFb = $('#phone-feedback');
     phoneField.on('input', function(){
