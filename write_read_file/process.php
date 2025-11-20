@@ -30,7 +30,7 @@ exit(); //stop processing, otherwise, errors below
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="description" content="This online portfolio that demonstrates the work that I've done to compelete the Write/Read File Assignment LIS4381 Web Applications Development.">
-	<meta name="author" content="Jordyn Dees">
+	<meta name="author" content="Jancarlo Rojas">
 	<link rel="icon" href="favicon.ico">
 
 	<title>Write/Read File</title>
