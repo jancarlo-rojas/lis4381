@@ -1,26 +1,10 @@
 <?php
-//show errors: at least 1 and 4...
+ 
 ini_set('display_errors', 1);
-//ini_set('log_errors', 1);
-//ini_set('error_log', dirname(__FILE__) . '/error_log.txt');
+ 
 error_reporting(E_ALL);
 
-//use for inital test of form inputs
-//exit(print_r($_POST));
-
-//exit(print_r($_POST)); //display $_POST array values from form
-
-/*
-// or, for nicer display in browser...
-echo "<pre>";
-print_r($_POST);
-echo "</pre>";
-exit(); //stop processing, otherwise, errors below
-//After testing, comment out above lines.
-*/
-
-               
-//code to process inserts goes here
+ 
 $pst_name_v = $_POST['name'];
 $pst_street_v = $_POST['street'];
 $pst_city_v = $_POST['city'];
@@ -35,7 +19,7 @@ $pst_notes_v = $_POST['notes'];
 
 
 
-//exit($pst_name_v . ", ". $pst_street_v . ", ". $pst_city_v . ", ". $pst_state_v . ", ". $pst_zip_v . ", ". $pst_phone_v . ", ". $pst_email_v . ", ". $pst_url_v . ", ". $pst_ytd_sales_v . ", ". $pst_notes_v);
+ 
 
 
 
@@ -248,8 +232,8 @@ try
     $last_auto_increment_id = $db->lastInsertId();
 
 
-    //include('index.php'); //forwarding is faster, one trip to server
-header('Location: index.php'); //sometimes, redirecting is needed (two trips to server)
+    
+header('Location: index.php'); 
 }
 
 catch(PDOException $e)

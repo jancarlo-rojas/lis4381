@@ -63,7 +63,7 @@ $statement->execute();
                         
 						?>
 
-						<!--Includ petstore information here.-->
+					
 						<tr class="text-left">
 							<td><?php echo htmlspecialchars($result['pst_name']); ?></td>
 							<td><?php echo htmlspecialchars($result['pst_street']); ?></td>
@@ -75,9 +75,9 @@ $statement->execute();
 							<td><?php echo htmlspecialchars($result['pst_url']); ?></td>
 							<td class="text-right"><?php echo htmlspecialchars($result['pst_ytd_sales']); ?></td>
 
-							<!-- <td><?php //echo $result['pst_notes'];?></td>-->
+							<?php ?>
 
-							<!-- Create form button and hidden input fields to pass petstore and category info to edit petstore.. //-->
+							
 
 							<td><?php echo htmlspecialchars($result['pst_notes']); ?></td>
 
@@ -89,7 +89,7 @@ $statement->execute();
 								</form>
 							</td>
 
-							<!-- Create form button and hidden input fields to pass petstore info to delete petstore. //-->
+							
 
 							<td>
 								<form
@@ -114,18 +114,15 @@ $statement->execute();
 						</tbody>
                     
 					</table>
-				</div> <!--end table-responsive-->
+				</div> 
 
 					
 
 				<?php include_once "global/footer.php"; ?>
 
-			</div> <!-- starter-template -->
-    </div> <!-- end container -->
-
-		<!-- Bootstrap JavaScript
-				 ================================================== -->
-		<!-- Placed at end of document so pages load faster -->		
+			</div> 
+    </div> 
+	
 		<?php include_once("../js/include_js.php"); ?>	
 		
 		<script type="text/javascript">

@@ -12,7 +12,7 @@
 
 		<?php include_once("css/include_css.php"); ?>	
 
-		<!-- Carousel styles -->
+		 
 		<style type="text/css">
 		 h2
 		 {
@@ -36,11 +36,10 @@
 		 {
 			 margin: 20px;
 		 }
-
-						 /* Make carousel images fill the slide area without whitespace */
+ 
 						 .carousel .item { height: 360px; background:#000; position:relative; }
 						 .carousel .item .carousel-img { width:100%; height:100%; object-fit:cover; display:block; }
-								 /* Overlay text (appears on hover) */
+								 
 								 .carousel-overlay{
 									 position:absolute;
 									 top:50%;
@@ -48,7 +47,7 @@
 									 transform:translate(-50%,-50%);
 									 color:#fff;
 									 text-align:center;
-									 /* no boxed background; text will float over image */
+								 
 									 background:transparent;
 									 padding:6px 8px;
 									 border-radius:4px;
@@ -56,7 +55,7 @@
 									 transition:background .22s ease, transform .18s ease;
 								}
 								 .carousel-overlay h3{ margin:0 0 6px 0; font-size:20px; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,0.7);} 
-								 /* subtle translucent pill for the button so it remains legible without a box */
+							 
 								 .carousel-overlay .btn{
 									 font-weight:600;
 									 background: rgba(0,0,0,0.45);
@@ -68,7 +67,7 @@
 									 text-shadow: none;
 								 }
 								 .carousel-overlay .btn:hover{ background: rgba(0,0,0,0.6); }
-								 /* On small screens show overlay always (no hover) */
+								 
 								 @media (max-width:768px){ .carousel-overlay{ opacity:1; background:transparent; } }
 		</style>
 
@@ -83,7 +82,7 @@
 					<?php include_once("global/header.php"); ?>	
 				</div>
 
-				<!-- Start Bootstrap Carousel  -->
+				 
 				<div class="bs-example">
 						<div
 							id="myCarousel"
@@ -94,13 +93,13 @@
 								data-keyboard="true"            
 								data-ride="carousel">
 						
-    				<!-- Carousel indicators -->
+    			 
 						<ol class="carousel-indicators">
 							<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
 							<li data-target="#myCarousel" data-slide-to="1"></li>
 							<li data-target="#myCarousel" data-slide-to="2"></li>
 						</ol>   
-						<!-- Carousel items -->
+						 
 						<div class="carousel-inner" role="listbox">
 
 							<div class="active item">
@@ -134,7 +133,7 @@
 							</div>
 
 						</div>
-						<!-- Carousel nav -->
+						 
 						<a class="carousel-control left" href="#myCarousel" data-slide="prev">
 							<span class="glyphicon glyphicon-chevron-left"></span>
 						</a>
@@ -143,14 +142,14 @@
 						</a>
 					</div>
 				</div>
-				<!-- End Bootstrap Carousel  -->
+				 
 				
 				<?php
 				include_once "global/footer.php";
 				?>
 
-			</div> <!-- end starter-template -->
-    </div> <!-- end container -->
+			</div>  
+    </div>  
 
 		<?php include_once("js/include_js.php"); ?>	
 	  

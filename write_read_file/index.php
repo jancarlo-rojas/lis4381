@@ -21,7 +21,7 @@
 						<?php include_once("global/header.php"); ?>	
 					</div>
 
-					<!--Start form building-->
+					
 
 					<h2>File Data</h2>
 						<form class="form-horizontal" role="form" method="post" action="process.php">
@@ -42,12 +42,10 @@
 
 			<?php include_once "global/footer.php"; ?>
 			
-		</div> <!-- end starter-template -->
- </div> <!-- end container -->
+		</div>
+ </div>  
 
-	<!-- Bootstrap JavaScript
-	================================================== -->
-	<!-- Placed at end of document so pages load faster -->
+	
 			<?php include_once("../js/include_js.php"); ?>
 
 </body>

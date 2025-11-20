@@ -106,16 +106,14 @@
 
 			<?php include_once "global/footer.php"; ?>
 			
-		</div> <!-- end starter-template -->
- </div> <!-- end container -->
+		</div> 
+ </div> 
 
-	<!-- Bootstrap JavaScript
-	================================================== -->
-	<!-- Placed at end of document so pages load faster -->
+	
 			<?php include_once("../js/include_js.php"); ?>
 
 <script type="text/javascript">
- //See Regular Expressions: http://www.qcitr.com/usefullinks.htm#lesson7
+ 
  $(document).ready(function() {
 
 	$('#add_petstore').formValidation({
@@ -137,9 +135,7 @@
 									 message: 'Name no more than 30 characters'
 									},
 									regexp: {
-										//alphanumeric, hyphens, underscores, and spaces
-										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
-										//similar to: (though, \w supports other Unicode characters)
+									
 											regexp: /^[\w\-\s]+$/,
 										message: 'Name can only contain letters, numbers, hyphens, and underscore'
 									},									
@@ -157,7 +153,7 @@
 											message: 'Street no more than 30 characters'
 									},
 									regexp: {
-										//street: only letters, numbers, commas, hyphens, space character, and periods
+										
 										regexp: /^[a-zA-Z0-9,\-\s\.]+$/,		
 									message: 'Street can only contain letters, numbers, commas, hyphens, or periods'
 									},									
@@ -175,7 +171,7 @@
 											message: 'City no more than 30 characters'
 									},
 									regexp: {
-										//city: only letters, numbers, commas, hyphens, space character, and periods. Can contain hyphens. E.x. Winston-Salem
+										
 										regexp: /^[a-zA-Z0-9,\-\s\.]+$/,		
 									message: 'City can only contain letters, numbers, commas, hyphens, or periods'
 									},									
