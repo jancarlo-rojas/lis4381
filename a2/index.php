@@ -5,7 +5,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Assignment 2">
-  <meta name="author" content="">
+  <meta name="author" content="Jancarlo Rojas">
   <link rel="icon" href="favicon.ico">
 
   <title>LIS4381 - Assignment2</title>
@@ -21,7 +21,6 @@
         <?php include_once("global/header.php"); ?>
       </div>
 
-  <h2>Assignment 2</h2>
   <p class="text-justify">This assignment required the installation of Android Studio and the setup of a basic Android project. The goal was to familiarize myself with the Android development environment and create a simple user interface.</p>
 
   <h4>Assignment 2 Screenshot 1</h4>

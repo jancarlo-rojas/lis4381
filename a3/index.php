@@ -5,7 +5,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Assignment 3">
-  <meta name="author" content="">
+  <meta name="author" content="Jancarlo Rojas">
   <link rel="icon" href="favicon.ico">
 
   <title>LIS4381 - Assignment3</title>
@@ -21,7 +21,7 @@
         <?php include_once("global/header.php"); ?>
       </div>
 
-      <h2>Assignment 3</h2>
+      
       <p class="text-justify">This assignment focused on creating a more complex Android application with multiple activities and a database backend. The goal was to deepen my understanding of Android development and database integration.</p>
 
       <h4>Screenshots</h4>

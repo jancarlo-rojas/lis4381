@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="My online portfolio that illustrates skills acquired while working through various project requirements.">
-    <meta name="author" content="Your Name Here!">
+    <meta name="author" content="Jancarlo Rojas">
     <link rel="icon" href="favicon.ico">
 
     <title>LIS4381 - Assignment4</title>
@@ -94,7 +94,7 @@
                                 <div class="form-group">
                                         <label for="state">State</label>
                                         <div class="bubble-row">
-                                            <input id="state" type="text" class="form-control bubble-input" name="state" maxlength="2" />
+                                            <input id="state" type="text" class="form-control bubble-input" name="state" minlength="2" />
                                         </div>
                                 </div>
 
@@ -108,7 +108,7 @@
                                 <div class="form-group">
                                         <label for="phone">Phone</label>
                                         <div class="bubble-row">
-                                            <input id="phone" type="tel" inputmode="numeric" pattern="\d{10}" maxlength="10" minlength="10" class="form-control bubble-input" name="phone" />
+                                            <input id="phone" type="tel" inputmode="numeric" pattern="\d{10}" minlength="10" class="form-control bubble-input" name="phone" />
                                         </div>
                                         <div id="phone-feedback" class="help-block text-danger" style="display:none; text-align:center; margin-top:6px;"></div>
                                 </div>

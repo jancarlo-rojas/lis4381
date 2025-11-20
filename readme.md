@@ -29,7 +29,9 @@
 	- Develop 3 Skillsets
 	- Add a favicon to each page
 5. [A5 README.md](a5/README.md "My A5 README.md file")
-
+	- Client and side verification
+	- Server side verification
+	- Skillsets 13-15
 6. [P1 README.md](p1/README.md "My p1 README.md file")
 	- Develop an App in Android Studio
 	- Create a Shadow for button

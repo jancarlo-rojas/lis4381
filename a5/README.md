@@ -1,51 +1,32 @@
-> **NOTE:** This README.md file should be placed at the **root of each subdirectory--e.g., a1, a2, etc.**
->
->Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
->
+# LIS4381
 
-# Course Title
+## Jancarlo Rojas
 
-## Your Name
-
-### Assignment # Requirements:
-
-*Sub-Heading:*
-
-1. Ordered-list items
-2. 
-3. 
+### Assignment 5 Requirements:
 
 #### README.md file should include the following items:
 
-* Bullet-list items
-* 
-* 
-* 
+* Client and side verification
+* Server side verification
+* Skillsets 13-15
 
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
-> #### Git commands w/short descriptions:
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
+#### Assignment Screenshots :
 
-#### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
+*Index*:
 
-*Screenshot of AMPPS running http://localhost*:
+![Index.php](img/a5index.png)
 
-![AMPPS Installation Screenshot](img/ampps.png)
+*Invalid*:
 
-*Screenshot of running java Hello*:
+| ![Failed](img/addpetstoreinvalid.png) | ![Failed](img/invalidmsg.png) | 
 
-![JDK Installation Screenshot](img/jdk_install.png)
 
-*Screenshot of Android Studio - My First App*:
+*Valid*
 
-![Android Studio Installation Screenshot](img/android.png)
+| ![Failed](img/addpetstore.png) | ![Failed](img/addpetstore1.png) | 
+
+
+---
+
+
