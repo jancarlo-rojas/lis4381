@@ -4,7 +4,7 @@
 
 ### Assignment 5 Requirements:
 
-* Client and side verification
+
 * Server side verification
 * Skillsets 13-15
 * Read and write to a file
