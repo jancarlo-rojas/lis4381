@@ -7,12 +7,8 @@
 * Client and side verification
 * Server side verification
 * Skillsets 13-15
-
-#### README.md file should include the following items:
-
-* Client and side verification
-* Server side verification
-* 
+* Read and write to a file
+* Develop a calculator
 
 #### Assignment Screenshots :
 
@@ -34,9 +30,7 @@
 
 ---
 
-Skillsets:
-
-
+*Skillsets*:
 
 *Sphere Volume Calculator*:
 
