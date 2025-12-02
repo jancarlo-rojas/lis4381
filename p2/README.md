@@ -18,7 +18,7 @@
 
 *Screenshot of Carousel*:
 
-![AMPPS Installation Screenshot](img\p2index.png)
+![t](img/p2index.png)
 
 *Screenshot ofP2*:
 
