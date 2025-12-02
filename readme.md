@@ -38,4 +38,8 @@
 	- Create a Shadow for button
 	- Make app responsive
 	- Create Skillsets
-
+7. [P2 README.md](p2/README.md "My p2 README.md file")
+	- Edit Data
+	- Delete Records
+	- Validation
+	- RSS Feed
