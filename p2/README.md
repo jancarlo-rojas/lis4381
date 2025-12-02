@@ -41,3 +41,7 @@
 ![Android Studio Installation Screenshot](img/p2deled.png)
 
 ![Android Studio Installation Screenshot](img/dele.png)
+
+*RSS*
+
+![Android Studio Installation Screenshot](img/rssp2.png)
