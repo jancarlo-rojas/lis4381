@@ -3,49 +3,41 @@
 >Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
 >
 
-# Course Title
+# LIS4381
 
-## Your Name
+## Jancarlo Rojas
 
-### Assignment # Requirements:
+### Project 2 Requirements:
 
-*Sub-Heading:*
-
-1. Ordered-list items
-2. 
-3. 
-
-#### README.md file should include the following items:
-
-* Bullet-list items
-* 
-* 
-* 
-
-> This is a blockquote.
-> 
-> This is the second paragraph in the blockquote.
->
-> #### Git commands w/short descriptions:
-
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
+1. Edit Data
+2. Delete Records
+3. Validation
+4. RSS Feed
 
 #### Assignment Screenshots (Note: **BE SURE** to modify for specific course!):
 
-*Screenshot of AMPPS running http://localhost*:
+*Screenshot of Carousel*:
 
-![AMPPS Installation Screenshot](img/ampps.png)
+![AMPPS Installation Screenshot](img\p2index.png)
 
-*Screenshot of running java Hello*:
+*Screenshot ofP2*:
 
-![JDK Installation Screenshot](img/jdk_install.png)
+![JDK Installation Screenshot](img/p2ind.png)
 
-*Screenshot of Android Studio - My First App*:
+*SS of Fail*:
 
-![Android Studio Installation Screenshot](img/android.png)
+![Android Studio Installation Screenshot](img/p2fail.png)
+
+*Failed Screenshot*
+
+![Android Studio Installation Screenshot](img/p2wrong.png)
+
+*Edit SS*
+
+![Android Studio Installation Screenshot](img/p2edit.png)
+
+*Delete SS*
+
+![Android Studio Installation Screenshot](img/p2deled.png)
+
+![Android Studio Installation Screenshot](img/dele.png)
