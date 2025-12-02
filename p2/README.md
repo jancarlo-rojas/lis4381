@@ -26,11 +26,11 @@
 
 *SS of Fail*:
 
-![Android Studio Installation Screenshot](img/p2fail.png)
+![Android Studio Installation Screenshot](img/p2wrong.png)
 
 *Failed Screenshot*
 
-![Android Studio Installation Screenshot](img/p2wrong.png)
+![Android Studio Installation Screenshot](img/p2fail.png)
 
 *Edit SS*
 
@@ -38,9 +38,9 @@
 
 *Delete SS*
 
-![Android Studio Installation Screenshot](img/p2deled.png)
-
 ![Android Studio Installation Screenshot](img/dele.png)
+
+![Android Studio Installation Screenshot](img/p2deled.png)
 
 *RSS*
 
